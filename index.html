@@ -41,9 +41,11 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" /></noscript>
 <link rel="preconnect" href="https://fonts.cdnfonts.com" crossorigin />
-<link href="https://fonts.cdnfonts.com/css/sf-pro-display" rel="stylesheet" />
+<link href="https://fonts.cdnfonts.com/css/sf-pro-display" rel="stylesheet" media="print" onload="this.media='all'" />
+<noscript><link href="https://fonts.cdnfonts.com/css/sf-pro-display" rel="stylesheet" /></noscript>
 <title>Martin Miller · Builder &amp; Creator</title>
 <script>document.documentElement.className += " js";(function(){var d=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;document.documentElement.setAttribute("data-theme",d?"dark":"light");})();</script>
 <style>
@@ -176,16 +178,16 @@
   .brand img{height:34px;width:auto;display:block}
   .brand img,.drawer-top img,.foot-brand img{transition:filter .5s ease}
   .head-actions{display:flex;align-items:center;gap:2px}
-  .theme-toggle{appearance:none;border:0;background:transparent;cursor:pointer;width:44px;height:44px;border-radius:12px;position:relative;display:flex;align-items:center;justify-content:center;color:var(--text);transition:background .18s ease,transform .16s var(--ease)}
-  .theme-toggle:active{background:var(--chip);transform:scale(.92)}
-  @media (hover:hover){.theme-toggle:hover{background:var(--chip)}}
+  .theme-toggle{appearance:none;border:2px solid transparent;background-clip:padding-box;background-color:transparent;cursor:pointer;width:48px;height:48px;border-radius:12px;position:relative;display:flex;align-items:center;justify-content:center;color:var(--text);transition:background-color .18s ease,transform .16s var(--ease)}
+  .theme-toggle:active{background-color:var(--chip);transform:scale(.92)}
+  @media (hover:hover){.theme-toggle:hover{background-color:var(--chip)}}
   .theme-toggle svg{position:absolute;width:22px;height:22px;transition:transform .6s cubic-bezier(.34,1.45,.64,1),opacity .3s ease}
   .theme-toggle .ic-moon{opacity:1;transform:rotate(0deg) scale(1)}
   .theme-toggle .ic-sun{opacity:0;transform:rotate(120deg) scale(.35)}
   :root[data-theme="dark"] .theme-toggle .ic-sun{opacity:1;transform:rotate(0deg) scale(1)}
   :root[data-theme="dark"] .theme-toggle .ic-moon{opacity:0;transform:rotate(-120deg) scale(.35)}
-  .burger{appearance:none;border:0;background:transparent;cursor:pointer;width:44px;height:44px;margin-right:-10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;border-radius:12px;transition:background .18s ease,transform .16s var(--ease)}
-  .burger:active{background:var(--chip);transform:scale(.92)}
+  .burger{appearance:none;border:2px solid transparent;background-clip:padding-box;background-color:transparent;cursor:pointer;width:48px;height:48px;margin-right:-10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;border-radius:12px;transition:background-color .18s ease,transform .16s var(--ease)}
+  .burger:active{background-color:var(--chip);transform:scale(.92)}
   .burger span{display:block;width:22px;height:2px;border-radius:2px;background:var(--text);transition:transform .35s var(--ease),opacity .25s ease}
   .burger.open span:nth-child(1){transform:translateY(4.5px) rotate(45deg)}
   .burger.open span:nth-child(2){transform:translateY(-4.5px) rotate(-45deg)}
@@ -317,20 +319,22 @@
   @media (hover:hover){a.foot-row:hover span{text-decoration:underline}}
   .copyright{color:var(--muted2);font-size:13px;line-height:1.7;padding:22px 0 4px;border-top:1px solid var(--gray2);margin-top:38px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
-  /* ---------- TAP TARGETS (invisible hit-area expansion to 48px, no visual change) ---------- */
-  .brand,.theme-toggle,.burger,.drawer-close,.link-more,.sec-more,.proj-link,.contact-row a.v,.foot-box ul a,.drawer .drawer-social a,.foot-row{position:relative}
-  .brand::after,.theme-toggle::after,.burger::after,.drawer-close::after,.link-more::after,.sec-more::after,.proj-link::after,.contact-row a.v::after,.foot-box ul a::after,.drawer .drawer-social a::after,.foot-row::after{content:"";position:absolute}
-  .brand::after{inset:-7px -2px}
-  .theme-toggle::after,.burger::after{inset:-2px}
-  .drawer-close::after{inset:-6px}
-  .link-more::after{inset:-14px -6px}
-  .sec-more::after{inset:-15px -6px}
-  .proj-link::after{inset:-15px -6px}
-  .contact-row a.v::after{inset:-15px -8px}
-  .foot-box ul a{display:inline-block}
-  .foot-box ul a::after{inset:-14px -6px}
-  .drawer .drawer-social a::after{inset:-6px -6px}
-  .foot-row::after{inset:-7px 0}
+  /* ---------- TAP TARGETS (real 48px element boxes: padding grows the box, equal negative margins keep the layout and text exactly in place) ---------- */
+  .brand{padding:7px 1px;margin:-7px -1px}
+  .link-more{padding:14px 6px;margin:-14px -6px}
+  .sec-more{padding:15px 6px;margin:-15px -6px 3px}
+  .proj-link{padding:15px 6px;margin:-15px -6px}
+  .contact-row a.v{padding:15px 8px;margin:-15px -8px}
+  .foot-box{display:flex;flex-direction:column}
+  .foot-box ul a{display:inline-block;padding:16px 14px;margin:-16px -14px}
+  .foot-row{padding:16px 0;margin:-8px 0}
+  .drawer .drawer-social a{padding:16px 6px;margin:-9px -4px}
+
+  /* ---------- RESUME CTA ---------- */
+  .resume-card{background:var(--gray);border-radius:var(--radius);padding:34px 30px;display:flex;align-items:center;justify-content:space-between;gap:18px 30px;flex-wrap:wrap;transition:background-color .5s ease}
+  .resume-card h2{margin:0;font-size:clamp(26px,3.6vw,32px);font-weight:800;letter-spacing:-.02em;line-height:1.15}
+  .resume-card p{margin:8px 0 0;color:var(--muted);font-size:16px;line-height:1.55;max-width:480px}
+  .resume-card .btn{flex:0 0 auto}
 
   @media (max-width:900px){
     .grid4{grid-template-columns:1fr 1fr}
@@ -346,8 +350,10 @@
     section{padding-top:60px}
     .foot-inner{padding:48px 22px 40px}
     .foot-grid{gap:34px}
-    .foot-row{flex-direction:column;gap:2px;padding:10px 0}
+    .foot-row{flex-direction:column;gap:2px;padding:10px 0;margin-top:0;margin-bottom:0}
     .foot-row span{text-align:left}
+    .resume-card{padding:26px 22px}
+    .resume-card .btn{width:100%}
     .copyright{flex-direction:column;gap:4px}
   }
 </style>
@@ -509,6 +515,17 @@
       <div class="now-row"><span class="now-dot" aria-hidden="true"></span><p><b>Dixlen:</b> turning the demo into a real product, design first.</p></div>
     </div>
     <p class="now-updated reveal">Updated December 2026</p>
+  </section>
+
+  <!-- RESUME CTA -->
+  <section id="resume">
+    <div class="resume-card reveal">
+      <div>
+        <h2>Prefer the short version?</h2>
+        <p>My resume: the projects, skills and experience on one page, ready to read right in your browser.</p>
+      </div>
+      <a class="btn" href="assets/Martin%27s-Resume.pdf" target="_blank" rel="noopener">View my resume</a>
+    </div>
   </section>
 </div>
 </main>
