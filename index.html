@@ -139,18 +139,10 @@
       --bar-b:rgba(245,245,247,.38);
       --bar-c:rgba(245,245,247,.6);
     }
-    :root:not([data-theme]) .cover-promply{background:linear-gradient(160deg,#202023 0%,#17171A 55%,#101012 100%)}
-    :root:not([data-theme]) .cover-dixlen{background:linear-gradient(160deg,#1E1E21 0%,#16161A 55%,#0E0E10 100%)}
-    :root:not([data-theme]) .cover-captier{background:linear-gradient(160deg,#212124 0%,#18181B 55%,#111113 100%)}
-    :root:not([data-theme]) .cover-finance{background:linear-gradient(160deg,#1F1F22 0%,#17171A 55%,#0F0F11 100%)}
     :root:not([data-theme]) .brand img,:root:not([data-theme]) .drawer-top img,:root:not([data-theme]) .foot-brand img{filter:invert(1)}
     :root:not([data-theme]) .theme-toggle .ic-sun{opacity:1;transform:rotate(0deg) scale(1)}
     :root:not([data-theme]) .theme-toggle .ic-moon{opacity:0;transform:rotate(-120deg) scale(.35)}
   }
-  :root[data-theme="dark"] .cover-promply{background:linear-gradient(160deg,#202023 0%,#17171A 55%,#101012 100%)}
-  :root[data-theme="dark"] .cover-dixlen{background:linear-gradient(160deg,#1E1E21 0%,#16161A 55%,#0E0E10 100%)}
-  :root[data-theme="dark"] .cover-captier{background:linear-gradient(160deg,#212124 0%,#18181B 55%,#111113 100%)}
-  :root[data-theme="dark"] .cover-finance{background:linear-gradient(160deg,#1F1F22 0%,#17171A 55%,#0F0F11 100%)}
   :root[data-theme="dark"] .brand img,:root[data-theme="dark"] .drawer-top img,:root[data-theme="dark"] .foot-brand img{filter:invert(1)}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
@@ -250,18 +242,11 @@
   /* ---------- PROJECTS ---------- */
   .projects{display:grid;grid-template-columns:1fr 1fr;gap:16px}
   .proj{border-radius:24px;overflow:hidden;background:var(--gray);display:flex;flex-direction:column}
-  .proj-cover{position:relative;min-height:208px;padding:24px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
-  .proj-cover .brandline{position:relative;z-index:2}
-  .proj-cover h3{margin:0;font-weight:800;letter-spacing:-.018em;font-size:clamp(28px,3.4vw,36px);line-height:1.06;color:var(--text)}
-  .proj-cover h3 small{display:block;font-weight:500;font-size:15px;margin-top:6px;color:var(--cover-sub);letter-spacing:-.004em;line-height:1.4}
-  .cover-promply{background:linear-gradient(160deg,#FBFBFC 0%,#EFEFF2 55%,#E3E3E8 100%)}
-  .cover-dixlen{background:linear-gradient(160deg,#FAFAFB 0%,#ECECF0 55%,#DBDBE1 100%)}
-  .cover-captier{background:linear-gradient(160deg,#FCFCFD 0%,#F1F1F4 55%,#E6E6EB 100%)}
-  .cover-finance{background:linear-gradient(160deg,#FAFAFB 0%,#EEEFF1 55%,#DEDEE4 100%)}
-  .bars{position:absolute;right:22px;bottom:0;display:flex;gap:7px;align-items:flex-end;z-index:1;opacity:.55}
-  .bars i{display:block;width:18px;border-radius:5px 5px 0 0;background:var(--bar-a)}
-  .bars i:nth-child(1){height:26px}.bars i:nth-child(2){height:44px}.bars i:nth-child(3){height:36px}.bars i:nth-child(4){height:62px;background:var(--bar-b)}.bars i:nth-child(5){height:86px;background:var(--bar-c)}
+  .proj-cover{position:relative;aspect-ratio:1200/630;overflow:hidden;background:var(--gray2)}
+  .proj-cover img{width:100%;height:100%;display:block;object-fit:cover}
   .proj-body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1;background:var(--gray)}
+  .proj-body h3{margin:0 0 10px;font-weight:800;letter-spacing:-.018em;font-size:clamp(24px,3vw,30px);line-height:1.1;color:var(--text)}
+  .proj-body h3 small{display:block;font-weight:500;font-size:15px;margin-top:5px;color:var(--muted);letter-spacing:-.004em;line-height:1.4}
   .proj-body p{margin:0;color:var(--muted);line-height:1.6;font-size:15px}
   .mini-tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}
   .mini-tags span{font-size:12.5px;font-weight:500;padding:6px 11px;border-radius:999px;background:var(--tag-bg);color:var(--muted);box-shadow:inset 0 0 0 1px var(--gray2);transition:background-color .5s ease}
@@ -435,36 +420,33 @@
 
     <div class="projects stagger">
       <article class="proj reveal">
-        <div class="proj-cover cover-promply">
-          <div class="brandline">
-            <h3>Promply<small>Never lose a good prompt again.</small></h3>
-          </div>
+        <div class="proj-cover">
+          <img src="assets/covers/promply.jpg" alt="Promply social share card with its colorful P logo" width="1200" height="630" loading="lazy" />
         </div>
         <div class="proj-body">
+          <h3>Promply<small>Never lose a good prompt again.</small></h3>
           <p>A Persian AI prompt library and community platform. Discover prompts for image and video AI, save the ones you love, and share your own with creators.</p>
           <div class="mini-tags"><span>AI Prompts</span><span>Persian RTL</span><span>Community</span></div>
           <div class="proj-links"><a class="proj-link chev" href="https://promply.ir" target="_blank" rel="noopener">Visit the site</a></div>
         </div>
       </article>
       <article class="proj reveal">
-        <div class="proj-cover cover-dixlen">
-          <div class="brandline">
-            <h3>Dixlen<small>A community, built from scratch.</small></h3>
-          </div>
+        <div class="proj-cover">
+          <img src="assets/covers/dixlen.jpg" alt="Dixlen social share card with its logo on a violet background" width="1200" height="630" loading="lazy" />
         </div>
         <div class="proj-body">
+          <h3>Dixlen<small>A community, built from scratch.</small></h3>
           <p>A social community with profiles, a feed, groups and gamification: points, badges and ranks. Designed and engineered end to end, with no off-the-shelf platform underneath.</p>
           <div class="mini-tags"><span>Rust + React</span><span>Social</span><span>Gamification</span></div>
           <div class="proj-links"><a class="proj-link chev" href="https://mrtinmlr.github.io/Dixlen/" target="_blank" rel="noopener">Try the demo</a></div>
         </div>
       </article>
       <article class="proj reveal">
-        <div class="proj-cover cover-captier">
-          <div class="brandline">
-            <h3>captier<small>Same page, lighter on weak phones.</small></h3>
-          </div>
+        <div class="proj-cover">
+          <img src="assets/covers/captier.jpg" alt="captier GitHub social preview showing low, mid and high device tiers" width="1376" height="768" loading="lazy" />
         </div>
         <div class="proj-body">
+          <h3>captier<small>Same page, lighter on weak phones.</small></h3>
           <p>A tiny open source library that measures a visitor's device and writes low, mid or high to the page, so sites can drop heavy effects on weak phones. Under 2 KB, no dependencies.</p>
           <div class="mini-tags"><span>JavaScript</span><span>Open Source</span><span>MIT</span></div>
           <div class="proj-links">
@@ -474,13 +456,11 @@
         </div>
       </article>
       <article class="proj reveal">
-        <div class="proj-cover cover-finance">
-          <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-          <div class="brandline">
-            <h3>FinanceLand<small>Finance, explained simply.</small></h3>
-          </div>
+        <div class="proj-cover">
+          <img src="assets/covers/financeland.jpg" alt="FinanceLand social share card with its neon green F logo from the YouTube channel" width="1200" height="630" loading="lazy" />
         </div>
         <div class="proj-body">
+          <h3>FinanceLand<small>Finance, explained simply.</small></h3>
           <p>A finance education brand and YouTube channel in the making. Money topics broken down into clear, watchable stories.</p>
           <div class="mini-tags"><span>YouTube</span><span>Education</span><span>Finance</span></div>
           <div class="proj-links"><a class="proj-link chev" href="https://www.youtube.com/@financeland" target="_blank" rel="noopener">Visit the channel</a></div>
