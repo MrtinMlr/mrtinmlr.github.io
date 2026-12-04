@@ -2,20 +2,20 @@
 
 **Builder & Creator**
 
-I build products people use. Promply, my Persian prompt library, already has 158 prompts.
+I build websites, tools, and videos. I like small things that work well and get used every day.
 
 Live site: https://mrtinmlr.github.io/
 
 ## About
 
-I build websites, tools, and videos, and I put them out in the open. I started Promply in November 2026. It now holds 158 prompts and 26 articles.
+I'm Martin. I put what I make out in the open. I work in small steps and ship early, and I keep things simple enough to use every day.
 
 ## What I do
 
 - **Websites & platforms:** sites that load fast and work on a phone, no account needed.
-- **AI tools:** prompt libraries like Promply, and small tools like captier.
+- **AI tools:** I write prompts, and I build the tools that hold them.
 - **Communities:** Dixlen: profiles, a feed, and groups, built from scratch in Rust.
-- **Content systems:** a blog with 26 articles, and a YouTube channel, one video at a time.
+- **Content systems:** blog posts and videos, published in the open, one at a time.
 
 Got an idea? Tell me about it.
 
