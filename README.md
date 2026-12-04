@@ -2,22 +2,22 @@
 
 **Builder & Creator**
 
-I turn ideas into products people actually use.
+I build products people use. Promply, my Persian prompt library, already has 158 prompts.
 
 Live site: https://mrtinmlr.github.io/
 
 ## About
 
-I'm a builder who turns ideas into working products: websites, tools and systems people can actually use, not slide decks about them.
+I build websites, tools, and videos, and I put them out in the open. I started Promply in November 2026. It now holds 158 prompts and 26 articles.
 
 ## What I do
 
-- **Websites & platforms:** fast, mobile first, made to be used daily.
-- **AI tools:** prompt libraries and small tools people return to.
-- **Communities:** profiles, feeds and groups that feel alive.
-- **Content systems:** blogs and channels that compound over time.
+- **Websites & platforms:** sites that load fast and work on a phone, no account needed.
+- **AI tools:** prompt libraries like Promply, and small tools like captier.
+- **Communities:** Dixlen: profiles, a feed, and groups, built from scratch in Rust.
+- **Content systems:** a blog with 26 articles, and a YouTube channel, one video at a time.
 
-Let's build something useful together.
+Got an idea? Tell me about it.
 
 ## Projects
 
@@ -25,7 +25,7 @@ Let's build something useful together.
 
 Never lose a good prompt again.
 
-A Persian AI prompt library and community platform. Discover prompts for image and video AI, save the ones you love, and share your own with creators.
+Started in November 2026, now 158 prompts and 26 articles. Browse without an account and save the prompts you use.
 
 - Site: https://promply.ir
 
@@ -33,7 +33,7 @@ A Persian AI prompt library and community platform. Discover prompts for image a
 
 A community, built from scratch.
 
-A social community with profiles, a feed, groups and gamification: points, badges and ranks. Designed and engineered end to end, with no off-the-shelf platform underneath.
+Profiles, a feed, groups, and points, badges, and ranks. I'm building it from scratch in Rust and React, starting from an empty folder.
 
 - Demo: https://mrtinmlr.github.io/Dixlen/
 - Code: https://github.com/MrtinMlr/Dixlen
@@ -51,7 +51,7 @@ A tiny open source library that measures a visitor's device and writes low, mid 
 
 Finance, explained simply.
 
-A finance education brand and YouTube channel in the making. Money topics broken down into clear, watchable stories.
+A YouTube channel about money, in plain English. The first video is finished; the second one is being made.
 
 - Channel: https://www.youtube.com/@financeland
 
@@ -63,10 +63,8 @@ Product Building · AI Prompts · Web Development · UI Design · Front-End · R
 
 ## Now
 
-What I'm working on at the moment.
-
-- **FinanceLand:** producing the second video for the channel: finance, told as a story.
-- **Dixlen:** turning the demo into a real product, design first.
+- **FinanceLand:** I'm making the second video, about why getting rich slowly is the only way that works.
+- **Dixlen:** turning the demo into a real product. Right now I'm working on the design, starting with the login page.
 
 ## Contact
 
@@ -79,5 +77,7 @@ What I'm working on at the moment.
 - YouTube: https://youtube.com/@MrtinMlr
 
 ## Resume
+
+The short version: one page with the projects, skills, and experience. It opens right in your browser.
 
 [Martin's Resume (PDF)](assets/Martin%27s-Resume.pdf)
