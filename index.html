@@ -29,7 +29,6 @@
 <meta name="twitter:image" content="https://mrtinmlr.github.io/og-image.png" />
 <link rel="apple-touch-icon" href="https://mrtinmlr.github.io/apple-touch-icon.png" />
 <link rel="manifest" href="https://mrtinmlr.github.io/manifest.json" />
-<link rel="preload" href="assets/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -398,9 +397,9 @@
   <div class="head-inner">
     <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
     <a class="brand" href="#top" aria-label="Martin Miller, home"><img class="logo-img" src="assets/logo.svg" alt="Martin Miller logo" width="47" height="34" /><img class="logo-img logo-dark" src="assets/logo-dark.svg" alt="" aria-hidden="true" width="47" height="34" /></a>
-    <nav class="head-nav" aria-label="Sections"><a href="#projects">Projects</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav>
+    <nav class="head-nav" aria-label="Sections"><a href="#projects">Projects</a><a href="assets/Martin-Miller-Resume.pdf" target="_blank" rel="noopener">Resume</a><a href="#contact">Contact</a></nav>
     <div class="head-actions">
-      <a class="lang-link" href="fa/" lang="fa" hreflang="fa" aria-label="Persian version">فارسی</a>
+      <a class="lang-link" href="fa/" lang="fa" hreflang="fa">فارسی</a>
       <button class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" aria-pressed="false">
         <svg class="ic-moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
         <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.3" fill="currentColor" stroke="none"/><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M5 5l1.7 1.7M17.3 17.3 19 19M19 5l-1.7 1.7M6.7 17.3 5 19"/></svg>
@@ -409,7 +408,7 @@
   </div>
 </header>
 <div class="scrim" id="scrim"></div>
-<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Menu">
+<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Menu" role="dialog" aria-modal="true">
   <div class="drawer-top">
     <img class="logo-img" src="assets/logo.svg" alt="Martin Miller logo" width="36" height="26" /><img class="logo-img logo-dark" src="assets/logo-dark.svg" alt="" aria-hidden="true" width="36" height="26" />
     <button class="drawer-close" id="drawerClose" aria-label="Close menu">✕</button>
@@ -445,7 +444,7 @@
   </div>
 
   <!-- PROJECTS -->
-  <section id="projects">
+  <section id="projects" tabindex="-1">
     <div class="sec-head reveal"><h2 class="title">Projects</h2></div>
     <a class="sec-more chev reveal" href="https://github.com/MrtinMlr" target="_blank" rel="noopener">See everything on GitHub</a>
 
@@ -457,7 +456,7 @@
         <div class="proj-body">
           <h3>Promply</h3><p class="tagline">Never lose a good prompt again.</p>
           <p>Started in November 2026; it now has 158 prompts and 26 articles. Mobile PageSpeed went from 73 to 84. Browse without signing up and save the ones you reuse.</p>
-          <ul class="mini-tags"><li>Live</li><li>Persian RTL</li><li>AI Prompts</li></ul>
+          <ul class="mini-tags" role="list"><li>Live</li><li>Persian RTL</li><li>AI Prompts</li></ul>
           <div class="proj-links"><a class="proj-link chev" href="https://promply.ir" target="_blank" rel="noopener" aria-label="Open site, Promply">Open site</a></div>
         </div>
       </article>
@@ -468,7 +467,7 @@
         <div class="proj-body">
           <h3>captier</h3><p class="tagline">Same page, lighter on weak phones.</p>
           <p>A tiny library that checks how capable a visitor's device is and marks the page low, mid, or high. Sites can then skip heavy effects where they'd lag. Under 2 KB, no dependencies, MIT.</p>
-          <ul class="mini-tags"><li>Open Source</li><li>JavaScript</li><li>MIT</li></ul>
+          <ul class="mini-tags" role="list"><li>Open Source</li><li>JavaScript</li><li>MIT</li></ul>
           <div class="proj-links">
             <a class="proj-link chev" href="https://mrtinmlr.github.io/captier/" target="_blank" rel="noopener" aria-label="Open demo, captier">Open demo</a>
             <a class="proj-link chev" href="https://github.com/MrtinMlr/captier" target="_blank" rel="noopener" aria-label="Code, captier on GitHub">Code</a>
@@ -482,7 +481,7 @@
         <div class="proj-body">
           <h3>Dixlen</h3><p class="tagline">A community, built from zero.</p>
           <p>Profiles, a feed, groups, points, badges, and ranks. Rust on the back end, React on the front.</p>
-          <ul class="mini-tags"><li>In progress</li><li>Rust + React</li><li>Gamification</li></ul>
+          <ul class="mini-tags" role="list"><li>In progress</li><li>Rust + React</li><li>Gamification</li></ul>
           <div class="proj-links"><a class="proj-link chev" href="https://mrtinmlr.github.io/Dixlen/" target="_blank" rel="noopener" aria-label="Open demo, Dixlen">Open demo</a><a class="proj-link chev" href="https://github.com/MrtinMlr/Dixlen" target="_blank" rel="noopener" aria-label="Code, Dixlen on GitHub">Code</a></div>
         </div>
       </article>
@@ -493,7 +492,7 @@
         <div class="proj-body">
           <h3>FinanceLand</h3><p class="tagline">Money, in plain English.</p>
           <p>A YouTube channel about personal finance, without the jargon. Video one is done; video two is in the works.</p>
-          <ul class="mini-tags"><li>Live</li><li>YouTube</li></ul>
+          <ul class="mini-tags" role="list"><li>Live</li><li>YouTube</li></ul>
           <div class="proj-links"><a class="proj-link chev" href="https://www.youtube.com/@financeland" target="_blank" rel="noopener" aria-label="Open channel, FinanceLand on YouTube">Open channel</a></div>
         </div>
       </article>
@@ -501,9 +500,9 @@
   </section>
 
   <!-- ABOUT -->
-  <section id="about">
+  <section id="about" tabindex="-1">
     <div class="sec-head reveal"><h2 class="title">About</h2></div>
-    <p class="lead reveal">I ship early and keep improving in the open. One small step, then publish, then the next step. Simple things get used every day.</p>
+    <p class="lead reveal">I ship early and keep improving in the open. One small step, then publish, then the next step, because simple things get used every day.</p>
     <p class="small-label reveal">What we could build together</p>
     <div class="grid4 stagger">
       <div class="build-card reveal"><h3>Websites</h3><p>Fast pages that feel good on a phone. No account required.</p></div>
@@ -515,9 +514,9 @@
   </section>
 
   <!-- SKILLS -->
-  <section id="skills">
+  <section id="skills" tabindex="-1">
     <div class="sec-head reveal"><h2 class="title">Skills</h2></div>
-    <ul class="pills reveal">
+    <ul class="pills reveal" role="list">
       <li class="pill">Rust</li><li class="pill">React</li><li class="pill">JavaScript</li><li class="pill">PHP</li><li class="pill">MySQL</li>
       <li class="pill">Front-End</li><li class="pill">UI Design</li><li class="pill">AI Prompts</li>
       <li class="pill">Community Building</li><li class="pill">YouTube</li><li class="pill">SEO</li><li class="pill">Git &amp; GitHub</li>
@@ -525,7 +524,7 @@
   </section>
 
   <!-- NOW -->
-  <section id="now">
+  <section id="now" tabindex="-1">
     <div class="sec-head reveal"><h2 class="title">Now</h2></div>
     <div class="now-card reveal">
       <div class="now-row"><span class="now-dot" aria-hidden="true"></span><p><b>FinanceLand:</b> Making video two, about why getting rich slowly is the only way that works.</p></div>
@@ -535,7 +534,7 @@
   </section>
 
   <!-- CONTACT -->
-  <section id="contact">
+  <section id="contact" tabindex="-1">
     <div class="sec-head reveal"><h2 class="title">Contact</h2></div>
     <div class="contact-card reveal">
       <div class="email-block">
@@ -552,7 +551,7 @@
   </section>
 
   <!-- RESUME CTA -->
-  <section id="resume">
+  <section id="resume" tabindex="-1">
     <div class="resume-card reveal">
       <div>
         <h2>Prefer a PDF?</h2>
@@ -572,7 +571,7 @@
         <div class="foot-brand"><img class="logo-img" src="assets/logo.svg" alt="Martin Miller logo" width="39" height="28" /><img class="logo-img logo-dark" src="assets/logo-dark.svg" alt="" aria-hidden="true" width="39" height="28" />Martin Miller</div>
         <p class="foot-tag">I build in public. Everything here is live, so open it and poke around.</p>
       </div>
-      <div class="foot-box"><h3>Pages</h3><ul><li><a href="#projects">Projects</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#now">Now</a></li><li><a href="#contact">Contact</a></li><li><a href="fa/" lang="fa" hreflang="fa">فارسی</a></li></ul>
+      <div class="foot-box"><h3>Pages</h3><ul role="list"><li><a href="#projects">Projects</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#now">Now</a></li><li><a href="#contact">Contact</a></li><li><a href="fa/" lang="fa" hreflang="fa">فارسی</a></li></ul>
         <div class="foot-icons">
           <a class="icon-link" href="https://www.linkedin.com/in/mrtinmlr" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
           <a class="icon-link" href="https://github.com/MrtinMlr" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
@@ -596,6 +595,7 @@
       closeBtn=document.getElementById("drawerClose"),
       mainEl=document.getElementById("main"),
       lastFocus=null,
+      pendingFocus=null,
       open=false;
   function setDrawer(state){
     open=state;
@@ -612,7 +612,11 @@
       closeBtn.focus();
     }else{
       if(mainEl)mainEl.inert=false;
-      if(lastFocus&&lastFocus.focus)lastFocus.focus();
+      if(pendingFocus){
+        var pf=pendingFocus;
+        pendingFocus=null;
+        pf.focus();
+      }else if(lastFocus&&lastFocus.focus)lastFocus.focus();
     }
   }
   burger.addEventListener("click",function(){setDrawer(!open);});
@@ -628,7 +632,16 @@
       else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
     }
   });
-  drawer.addEventListener("click",function(e){if(e.target.closest("a"))setDrawer(false);});
+  drawer.addEventListener("click",function(e){
+    var link=e.target.closest("a");
+    if(!link)return;
+    var href=link.getAttribute("href");
+    if(href&&href.charAt(0)==="#"){
+      var target=document.getElementById(href.slice(1));
+      if(target)pendingFocus=target;
+    }
+    setDrawer(false);
+  });
 
   var themeToggle=document.getElementById("themeToggle"),
       themeManual=false,

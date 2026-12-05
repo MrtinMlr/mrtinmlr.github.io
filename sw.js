@@ -1,6 +1,7 @@
 // Martin Miller personal page — minimal service worker.
-// Network-first for same-origin GET requests; the cache is only an offline
-// fallback, so a new deploy is always served fresh while online.
+// Network-first for same-origin GET requests. Every fetch revalidates with
+// the server (cache: 'no-cache'), so a new deploy is served fresh while
+// online; the cache is only an offline fallback.
 const CACHE = 'martin-miller-v1';
 self.addEventListener('install', (event) => {
   self.skipWaiting();
@@ -18,7 +19,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
   event.respondWith(
-    fetch(req)
+    fetch(req, {cache: 'no-cache'})
       .then((res) => {
         if (res && res.ok) {
           const copy = res.clone();
