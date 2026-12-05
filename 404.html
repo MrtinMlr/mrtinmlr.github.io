@@ -20,45 +20,12 @@
     body{background:#000000;color:#F5F5F7}
     p{color:#A1A1A6}
     a{color:#0A84FF}
-    .logo{filter:invert(1)}
   }
 </style>
 </head>
 <body>
 <main>
-<svg class="logo" width="47" height="34" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 728 528" role="img" aria-label="Martin Miller logo">
-  <defs>
-    <linearGradient id="gDark" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#45454c"/>
-      <stop offset="0.45" stop-color="#232329"/>
-      <stop offset="1" stop-color="#0a0a0c"/>
-    </linearGradient>
-    <linearGradient id="gLight" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#e6e8ec"/>
-      <stop offset="0.45" stop-color="#b6bac0"/>
-      <stop offset="1" stop-color="#71757d"/>
-    </linearGradient>
-    <linearGradient id="gSheen" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffffff" stop-opacity="0.55"/>
-      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.10"/>
-      <stop offset="0.72" stop-color="#ffffff" stop-opacity="0"/>
-    </linearGradient>
-    <filter id="softShadow" x="-25%" y="-25%" width="150%" height="160%">
-      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#101014" flood-opacity="0.28"/>
-    </filter>
-    <filter id="sheenBlur" x="-25%" y="-25%" width="150%" height="150%">
-      <feGaussianBlur stdDeviation="5"/>
-    </filter>
-  </defs>
-  <g fill="none" stroke-width="116" stroke-linecap="round" stroke-linejoin="round" filter="url(#softShadow)">
-    <path d="M 140 430 V 210 A 112 112 0 0 1 364 210 V 430" stroke="url(#gDark)"/>
-    <path d="M 364 430 V 210 A 112 112 0 0 1 588 210 V 430" stroke="url(#gLight)"/>
-  </g>
-  <g fill="none" stroke="url(#gSheen)" stroke-width="116" stroke-linecap="round" stroke-linejoin="round" opacity="0.5" filter="url(#sheenBlur)" transform="translate(0 -8)">
-    <path d="M 140 430 V 210 A 112 112 0 0 1 364 210 V 430"/>
-    <path d="M 364 430 V 210 A 112 112 0 0 1 588 210 V 430"/>
-  </g>
-</svg>
+<picture><source srcset="/assets/logo-dark.svg" media="(prefers-color-scheme: dark)"><img class="logo" src="/assets/logo.svg" alt="Martin Miller logo" width="47" height="34"></picture>
 
 <h1>404</h1>
 <p>This page isn&rsquo;t here.</p>

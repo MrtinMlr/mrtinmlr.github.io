@@ -29,7 +29,7 @@ A tiny library that checks how capable a visitor's device is and marks the page 
 
 A community, built from zero.
 
-Profiles, a feed, groups, points, badges, and ranks. Rust on the back end, React on the front. Right now I'm on the login screen.
+Profiles, a feed, groups, points, badges, and ranks. Rust on the back end, React on the front.
 
 - Demo: https://mrtinmlr.github.io/Dixlen/
 - Code: https://github.com/MrtinMlr/Dixlen
@@ -46,7 +46,7 @@ See everything on GitHub: https://github.com/MrtinMlr
 
 ## About
 
-I ship early and keep improving in the open. One small step, then publish, then the next step. Simple things get used every day, and Promply proves it: 158 prompts, no account needed.
+I ship early and keep improving in the open. One small step, then publish, then the next step. Simple things get used every day.
 
 ## What I do
 
