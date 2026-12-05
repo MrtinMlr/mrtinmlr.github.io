@@ -80,6 +80,6 @@ Rust · React · JavaScript · Web Development · Front-End · UI Design · Resp
 
 The short version: one page with projects, skills, and experience. It opens right in your browser.
 
-[Martin's Resume (PDF)](assets/Martin%27s-Resume.pdf)
+[Martin's Resume (PDF)](assets/Martin-Miller-Resume.pdf)
 
 Also available in Persian: [mrtinmlr.github.io/fa/](https://mrtinmlr.github.io/fa/), the same page, fully in Persian (RTL, Vazirmatn), linked from the header menu and the footer.
