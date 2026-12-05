@@ -2,22 +2,22 @@
 
 **Builder & Creator**
 
-I build websites, tools, and videos. I like small things that work well and get used every day.
+I'm Martin. I build websites, tools, and videos: small things that work well enough to use every day.
 
 Live site: https://mrtinmlr.github.io/
 
 ## About
 
-I'm Martin. I put what I make out in the open. I work in small steps and ship early, and I keep things simple enough to use every day.
+I show my work before it's finished. One small step, then publish, then the next step. If something is simple, people actually use it every day.
 
 ## What I do
 
-- **Websites & platforms:** sites that load fast and work on a phone, no account needed.
-- **AI tools:** I write prompts, and I build the tools that hold them.
-- **Communities:** Dixlen: profiles, a feed, and groups, built from scratch in Rust.
-- **Content systems:** blog posts and videos, published in the open, one at a time.
+- **Websites:** fast pages that feel good on a phone. No account required.
+- **AI tools:** I write the prompts, then build a place for them to live.
+- **Communities:** Dixlen has profiles, a feed, and groups. I'm writing it in Rust, from an empty folder.
+- **Content:** posts and videos, published one at a time, in the open.
 
-Got an idea? Tell me about it.
+Got something in mind? Tell me. Half an idea is enough.
 
 ## Projects
 
@@ -25,15 +25,15 @@ Got an idea? Tell me about it.
 
 Never lose a good prompt again.
 
-Started in November 2026, now 158 prompts and 26 articles. Browse without an account and save the prompts you use.
+Started in November 2026; it now has 158 prompts and 26 articles. Browse without signing up and save the ones you reuse.
 
 - Site: https://promply.ir
 
 ### Dixlen
 
-A community, built from scratch.
+A community, built from zero.
 
-Profiles, a feed, groups, and points, badges, and ranks. I'm building it from scratch in Rust and React, starting from an empty folder.
+Profiles, a feed, groups, points, badges, and ranks. Rust on the back end, React on the front. Right now I'm on the login screen.
 
 - Demo: https://mrtinmlr.github.io/Dixlen/
 - Code: https://github.com/MrtinMlr/Dixlen
@@ -42,16 +42,16 @@ Profiles, a feed, groups, and points, badges, and ranks. I'm building it from sc
 
 Same page, lighter on weak phones.
 
-A tiny open source library that measures a visitor's device and writes low, mid or high to the page, so sites can drop heavy effects on weak phones. Under 2 KB, no dependencies.
+A tiny library that checks how capable a visitor's device is and marks the page low, mid, or high. Sites can then skip heavy effects where they'd lag. Under 2 KB, no dependencies, MIT.
 
 - Demo: https://mrtinmlr.github.io/captier/
 - Code: https://github.com/MrtinMlr/captier
 
 ### FinanceLand
 
-Finance, explained simply.
+Money, in plain English.
 
-A YouTube channel about money, in plain English. The first video is finished; the second one is being made.
+A YouTube channel about personal finance, without the jargon. Video one is done; video two is in the works.
 
 - Channel: https://www.youtube.com/@financeland
 
@@ -59,12 +59,12 @@ See everything on GitHub: https://github.com/MrtinMlr
 
 ## Skills
 
-Product Building · AI Prompts · Web Development · UI Design · Front-End · Responsive Design · Community Building · Content Creation · YouTube · SEO · Git · GitHub
+Rust · React · JavaScript · Web Development · Front-End · UI Design · Responsive Design · AI Prompts · Product Building · Community Building · Content Creation · YouTube · SEO · Git · GitHub
 
 ## Now
 
-- **FinanceLand:** I'm making the second video, about why getting rich slowly is the only way that works.
-- **Dixlen:** turning the demo into a real product. Right now I'm working on the design, starting with the login page.
+- **FinanceLand:** Making video two, about why getting rich slowly is the only way that works.
+- **Dixlen:** Turning the demo into a real product. I'm on the design now, starting with the login page.
 
 ## Contact
 
@@ -78,8 +78,8 @@ Product Building · AI Prompts · Web Development · UI Design · Front-End · R
 
 ## Resume
 
-The short version: one page with the projects, skills, and experience. It opens right in your browser.
+The short version: one page with projects, skills, and experience. It opens right in your browser.
 
 [Martin's Resume (PDF)](assets/Martin%27s-Resume.pdf)
 
-Also available in Persian: [mrtinmlr.github.io/fa/](https://mrtinmlr.github.io/fa/) — the same page, fully in Persian (RTL, Vazirmatn), linked from the header menu and the footer.
+Also available in Persian: [mrtinmlr.github.io/fa/](https://mrtinmlr.github.io/fa/), the same page, fully in Persian (RTL, Vazirmatn), linked from the header menu and the footer.
