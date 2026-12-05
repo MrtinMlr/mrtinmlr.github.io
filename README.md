@@ -64,7 +64,7 @@ Rust · React · JavaScript · PHP · MySQL · Front-End · UI Design · AI Prom
 ## Now
 
 - **FinanceLand:** Making video two, about why getting rich slowly is the only way that works.
-- **Dixlen:** Turning the demo into a real product. I'm on the design now, starting with the login page.
+- **Dixlen:** Turning the demo into a real product.
 
 ## Contact
 
@@ -78,8 +78,8 @@ Rust · React · JavaScript · PHP · MySQL · Front-End · UI Design · AI Prom
 
 ## Resume
 
-Prefer a PDF? Everything here, on one page. Projects, skills, and experience, one page that opens right in your browser.
+Prefer a PDF? Projects, skills, and experience, on one page that opens right in your browser.
 
-[Martin's Resume (PDF)](assets/Martin-Miller-Resume.pdf)
+[Martin's Resume (PDF)](https://mrtinmlr.github.io/assets/Martin-Miller-Resume.pdf)
 
 Also available in Persian: [mrtinmlr.github.io/fa/](https://mrtinmlr.github.io/fa/), the same page, fully in Persian (RTL, Vazirmatn), linked from the header menu and the footer.
