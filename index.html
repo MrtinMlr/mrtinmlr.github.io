@@ -243,6 +243,12 @@
     html{scroll-behavior:auto}
     .js .reveal{opacity:1;transform:none;transition:none}
     .theme-toggle svg{transition:none}
+    .proj-cover img{transition:none}
+    @media (hover:hover){.proj-cover:hover img{transform:none}}
+    .proj-cover:active img{transform:none}
+    .pill,.mini-tags li,.proj-name{transition:none}
+    @media (hover:hover){.pill:hover,.mini-tags li:hover{transform:none}}
+    .pill:active,.mini-tags li:active,.proj-name:active{transform:none}
   }
 
   /* ---------- HERO ---------- */
@@ -273,27 +279,33 @@
   .note-line{margin:34px 0 0;font-size:clamp(24px,3.8vw,34px);font-weight:800;letter-spacing:-.02em;line-height:1.2}
 
   .pills{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:0;padding:0}
-  .pill{padding:10px 18px;border-radius:999px;background:var(--gray);font-size:15px;font-weight:500;color:var(--text);transition:background-color .5s ease}
+  .pill{padding:10px 18px;border-radius:999px;background:var(--gray);font-size:15px;font-weight:500;color:var(--text);transition:background-color .5s ease,transform .16s var(--ease)}
+  @media (hover:hover){.pill:hover{transform:scale(.96)}}
+  .pill:active{transform:scale(.93)}
 
   /* ---------- PROJECTS ---------- */
   .projects{display:grid;grid-template-columns:1fr 1fr;gap:16px}
   .proj{position:relative;border-radius:24px;overflow:hidden;background:var(--gray);display:flex;flex-direction:column}
-  .proj-cover{position:relative;aspect-ratio:1200/630;overflow:hidden;background:var(--gray2)}
-  .proj-cover img{width:100%;height:100%;display:block;object-fit:cover}
+  .proj-cover{display:block;position:relative;aspect-ratio:1200/630;overflow:hidden;background:var(--gray2)}
+  .proj-cover img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .5s var(--ease)}
+  @media (hover:hover){.proj-cover:hover img{transform:scale(1.05)}}
+  .proj-cover:active img{transform:scale(1.05)}
+  .proj-cover:focus-visible{outline:2px solid var(--focus-ring);outline-offset:-2px}
   .proj-body{padding:22px 24px 24px;display:flex;flex-direction:column;flex:1;background:var(--gray)}
   .proj-body h3{margin:0;font-weight:800;letter-spacing:-.018em;font-size:clamp(24px,3vw,30px);line-height:1.1;color:var(--text)}
+  .proj-name{display:inline-block;color:var(--link);transition:opacity .16s ease,transform .16s var(--ease)}
+  .proj-name:active{opacity:.55;transform:scale(.96)}
+  @media (hover:hover){.proj-name:hover{text-decoration:underline}}
   .proj-body .tagline{display:block;font-weight:500;font-size:15px;margin:5px 0 10px;color:var(--muted);letter-spacing:-.004em;line-height:1.4}
   .proj-body p{margin:0;color:var(--muted);line-height:1.6;font-size:15px}
   .mini-tags{display:flex;gap:7px;flex-wrap:wrap;margin:0;margin-top:14px;padding:0;list-style:none}
-  .mini-tags li{font-size:12.5px;font-weight:500;padding:6px 11px;border-radius:999px;background:var(--tag-bg);color:var(--muted);box-shadow:inset 0 0 0 1px var(--gray2);transition:background-color .5s ease}
+  .mini-tags li{font-size:12.5px;font-weight:500;padding:6px 11px;border-radius:999px;background:var(--tag-bg);color:var(--muted);box-shadow:inset 0 0 0 1px var(--gray2);transition:background-color .5s ease,transform .16s var(--ease)}
+  @media (hover:hover){.mini-tags li:hover{transform:scale(.96)}}
+  .mini-tags li:active{transform:scale(.93)}
   .proj-links{margin-top:auto;padding-top:18px;display:flex;gap:22px;flex-wrap:wrap}
   .proj-link{display:inline-flex;align-items:center;font-size:15px;font-weight:500;color:var(--link);transition:opacity .16s ease,transform .16s var(--ease)}
   .proj-link:active{opacity:.55;transform:scale(.96)}
   @media (hover:hover){.proj-link:hover{text-decoration:underline}}
-  .proj-main::after{content:"";position:absolute;inset:0}
-  .proj-links .proj-link:not(.proj-main){position:relative;z-index:1}
-  .proj-main:focus-visible{outline:none}
-  .proj-main:focus-visible::after{outline:2px solid var(--focus-ring);outline-offset:3px;border-radius:24px}
   .sec-more{font-size:16px;display:inline-block;margin-bottom:18px;color:var(--link);transition:opacity .16s ease,transform .16s var(--ease)}
   .sec-more:active{opacity:.55;transform:scale(.96)}
 
@@ -353,7 +365,7 @@
 
   /* ---------- CONTACT EMAIL ---------- */
   .email-block{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:24px 26px;border-bottom:1px solid var(--gray2)}
-  .email-link{font-size:clamp(20px,3.6vw,26px);font-weight:700;letter-spacing:-.015em;color:var(--text);word-break:break-all;transition:opacity .16s ease}
+  .email-link{font-size:clamp(20px,3.6vw,26px);font-weight:700;letter-spacing:-.015em;color:var(--link);word-break:break-all;transition:opacity .16s ease}
   .email-link:active{opacity:.55}
   @media (hover:hover){.email-link:hover{text-decoration:underline}}
   @media (max-width:600px){.email-block{padding:20px;gap:12px}}
@@ -452,50 +464,50 @@
 
     <div class="projects stagger">
       <article class="proj reveal in">
-        <div class="proj-cover">
-          <img src="assets/covers/promply.jpg" srcset="assets/covers/promply-736.jpg 736w, assets/covers/promply-1024.jpg 1024w, assets/covers/promply.jpg 1200w" sizes="(max-width: 900px) calc(100vw - 44px), 482px" decoding="async" alt="Screenshot of the Promply homepage" width="1200" height="630" fetchpriority="high" />
-        </div>
+        <a class="proj-cover" href="https://promply.ir" target="_blank" rel="noopener" aria-label="Open site, Promply">
+          <img src="assets/covers/promply.jpg" srcset="assets/covers/promply-736.jpg 736w, assets/covers/promply-1024.jpg 1024w, assets/covers/promply.jpg 1200w" sizes="(max-width: 900px) calc(100vw - 44px), 482px" decoding="async" alt="" width="1200" height="630" fetchpriority="high" />
+        </a>
         <div class="proj-body">
-          <h3>Promply</h3><p class="tagline">Never lose a good prompt again.</p>
+          <h3><a class="proj-name" href="https://promply.ir" target="_blank" rel="noopener">Promply</a></h3><p class="tagline">Never lose a good prompt again.</p>
           <p>Started in November 2026; it now has 158 prompts and 26 articles. Mobile PageSpeed went from 73 to 84. Browse without signing up and save the ones you reuse.</p>
           <ul class="mini-tags" role="list"><li>Live</li><li>Persian RTL</li><li>AI Prompts</li></ul>
-          <div class="proj-links"><a class="proj-link chev proj-main" href="https://promply.ir" target="_blank" rel="noopener" aria-label="Open site, Promply">Open site</a></div>
+          <div class="proj-links"><a class="proj-link chev" href="https://promply.ir" target="_blank" rel="noopener" aria-label="Open site, Promply">Open site</a></div>
         </div>
       </article>
       <article class="proj reveal">
-        <div class="proj-cover">
-          <img src="assets/covers/captier.jpg" srcset="assets/covers/captier-736.jpg 736w, assets/covers/captier-1024.jpg 1024w, assets/covers/captier.jpg 1200w" sizes="(max-width: 900px) calc(100vw - 44px), 482px" decoding="async" alt="Screenshot of the captier demo page" width="1200" height="630" loading="lazy" />
-        </div>
+        <a class="proj-cover" href="https://mrtinmlr.github.io/captier/" target="_blank" rel="noopener" aria-label="Open demo, captier">
+          <img src="assets/covers/captier.jpg" srcset="assets/covers/captier-736.jpg 736w, assets/covers/captier-1024.jpg 1024w, assets/covers/captier.jpg 1200w" sizes="(max-width: 900px) calc(100vw - 44px), 482px" decoding="async" alt="" width="1200" height="630" loading="lazy" />
+        </a>
         <div class="proj-body">
-          <h3>captier</h3><p class="tagline">Same page, lighter on weak phones.</p>
+          <h3><a class="proj-name" href="https://mrtinmlr.github.io/captier/" target="_blank" rel="noopener">captier</a></h3><p class="tagline">Same page, lighter on weak phones.</p>
           <p>A tiny library that checks how capable a visitor's device is and marks the page low, mid, or high. Sites can then skip heavy effects where they'd lag. Under 2 KB, no dependencies, MIT.</p>
           <ul class="mini-tags" role="list"><li>Open Source</li><li>JavaScript</li><li>MIT</li></ul>
           <div class="proj-links">
-            <a class="proj-link chev proj-main" href="https://mrtinmlr.github.io/captier/" target="_blank" rel="noopener" aria-label="Open demo, captier">Open demo</a>
+            <a class="proj-link chev" href="https://mrtinmlr.github.io/captier/" target="_blank" rel="noopener" aria-label="Open demo, captier">Open demo</a>
             <a class="proj-link chev" href="https://github.com/MrtinMlr/captier" target="_blank" rel="noopener" aria-label="Code, captier on GitHub">Code</a>
           </div>
         </div>
       </article>
       <article class="proj reveal">
-        <div class="proj-cover">
-          <img src="assets/covers/dixlen.jpg" srcset="assets/covers/dixlen-736.jpg 736w, assets/covers/dixlen-1024.jpg 1024w, assets/covers/dixlen.jpg 1200w" sizes="(max-width: 900px) calc(100vw - 44px), 482px" decoding="async" alt="Screenshot of the Dixlen demo feed" width="1200" height="630" loading="lazy" />
-        </div>
+        <a class="proj-cover" href="https://mrtinmlr.github.io/Dixlen/" target="_blank" rel="noopener" aria-label="Open demo, Dixlen">
+          <img src="assets/covers/dixlen.jpg" srcset="assets/covers/dixlen-736.jpg 736w, assets/covers/dixlen-1024.jpg 1024w, assets/covers/dixlen.jpg 1200w" sizes="(max-width: 900px) calc(100vw - 44px), 482px" decoding="async" alt="" width="1200" height="630" loading="lazy" />
+        </a>
         <div class="proj-body">
-          <h3>Dixlen</h3><p class="tagline">A community, built from zero.</p>
+          <h3><a class="proj-name" href="https://mrtinmlr.github.io/Dixlen/" target="_blank" rel="noopener">Dixlen</a></h3><p class="tagline">A community, built from zero.</p>
           <p>Profiles, a feed, groups, points, badges, and ranks. Rust on the back end, React on the front.</p>
           <ul class="mini-tags" role="list"><li>In progress</li><li>Rust + React</li><li>Gamification</li></ul>
-          <div class="proj-links"><a class="proj-link chev proj-main" href="https://mrtinmlr.github.io/Dixlen/" target="_blank" rel="noopener" aria-label="Open demo, Dixlen">Open demo</a><a class="proj-link chev" href="https://github.com/MrtinMlr/Dixlen" target="_blank" rel="noopener" aria-label="Code, Dixlen on GitHub">Code</a></div>
+          <div class="proj-links"><a class="proj-link chev" href="https://mrtinmlr.github.io/Dixlen/" target="_blank" rel="noopener" aria-label="Open demo, Dixlen">Open demo</a><a class="proj-link chev" href="https://github.com/MrtinMlr/Dixlen" target="_blank" rel="noopener" aria-label="Code, Dixlen on GitHub">Code</a></div>
         </div>
       </article>
       <article class="proj reveal">
-        <div class="proj-cover">
-          <img src="assets/covers/financeland.jpg" srcset="assets/covers/financeland-736.jpg 736w, assets/covers/financeland-1024.jpg 1024w, assets/covers/financeland.jpg 1200w" sizes="(max-width: 900px) calc(100vw - 44px), 482px" decoding="async" alt="Screenshot of the FinanceLand YouTube channel" width="1200" height="630" loading="lazy" />
-        </div>
+        <a class="proj-cover" href="https://www.youtube.com/@financeland" target="_blank" rel="noopener" aria-label="Open channel, FinanceLand on YouTube">
+          <img src="assets/covers/financeland.jpg" srcset="assets/covers/financeland-736.jpg 736w, assets/covers/financeland-1024.jpg 1024w, assets/covers/financeland.jpg 1200w" sizes="(max-width: 900px) calc(100vw - 44px), 482px" decoding="async" alt="" width="1200" height="630" loading="lazy" />
+        </a>
         <div class="proj-body">
-          <h3>FinanceLand</h3><p class="tagline">Money, in plain English.</p>
+          <h3><a class="proj-name" href="https://www.youtube.com/@financeland" target="_blank" rel="noopener">FinanceLand</a></h3><p class="tagline">Money, in plain English.</p>
           <p>A YouTube channel about personal finance, without the jargon. Video one is done; video two is in the works.</p>
           <ul class="mini-tags" role="list"><li>Live</li><li>YouTube</li></ul>
-          <div class="proj-links"><a class="proj-link chev proj-main" href="https://www.youtube.com/@financeland" target="_blank" rel="noopener" aria-label="Open channel, FinanceLand on YouTube">Open channel</a></div>
+          <div class="proj-links"><a class="proj-link chev" href="https://www.youtube.com/@financeland" target="_blank" rel="noopener" aria-label="Open channel, FinanceLand on YouTube">Open channel</a></div>
         </div>
       </article>
     </div>
