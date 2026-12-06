@@ -1,8 +1,11 @@
 // Martin Miller personal page — minimal service worker.
-// Network-first for same-origin GET requests. Every fetch revalidates with
-// the server (cache: 'no-cache'), so a new deploy is served fresh while
-// online; the cache is only an offline fallback.
-const CACHE = 'martin-miller-v1';
+// HTML is network-first: every fetch revalidates with the server
+// (cache: 'no-cache'), so a new deploy is served fresh while online.
+// Static assets (fonts, covers, logos, CSS, JS) are stale-while-revalidate:
+// served from the cache instantly on a repeat visit and refreshed in the
+// background. The cache is the offline fallback for everything.
+// Bump CACHE whenever a file changes under the same name (e.g. a cover).
+const CACHE = 'martin-miller-v2';
 self.addEventListener('install', (event) => {
   self.skipWaiting();
 });
@@ -18,15 +21,32 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  const accept = req.headers.get('accept') || '';
+  const isHTML = req.mode === 'navigate' || accept.includes('text/html');
+  if (isHTML) {
+    event.respondWith(
+      fetch(req, {cache: 'no-cache'})
+        .then((res) => {
+          if (res && res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE).then((cache) => cache.put(req, copy));
+          }
+          return res;
+        })
+        .catch(() => caches.match(req))
+    );
+    return;
+  }
   event.respondWith(
-    fetch(req, {cache: 'no-cache'})
-      .then((res) => {
+    caches.match(req).then((cached) => {
+      const network = fetch(req).then((res) => {
         if (res && res.ok) {
           const copy = res.clone();
           caches.open(CACHE).then((cache) => cache.put(req, copy));
         }
         return res;
-      })
-      .catch(() => caches.match(req))
+      }).catch(() => cached);
+      return cached || network;
+    })
   );
 });

@@ -22,11 +22,11 @@
 <meta property="og:site_name" content="مارتین مسرور" />
 <meta property="og:locale" content="fa_IR" />
 <meta property="og:image:alt" content="مارتین مسرور، توسعه‌دهنده وب" />
-<meta property="og:image" content="https://mrtinmlr.github.io/og-image-fa.png" />
+<meta property="og:image" content="https://mrtinmlr.github.io/og-image-fa.png?v=2" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="مارتین مسرور · توسعه‌دهنده وب" />
 <meta name="twitter:description" content="مارتین مسرور، توسعه‌دهنده وب. وب‌سایت، ابزار و ویدیو می‌سازم؛ چیزهای کوچکی که خوب کار می‌کنند و هر روز به کار می‌آیند." />
-<meta name="twitter:image" content="https://mrtinmlr.github.io/og-image-fa.png" />
+<meta name="twitter:image" content="https://mrtinmlr.github.io/og-image-fa.png?v=2" />
 <link rel="apple-touch-icon" href="https://mrtinmlr.github.io/apple-touch-icon.png" />
 <link rel="manifest" href="https://mrtinmlr.github.io/manifest.json" />
 <script type="application/ld+json">
@@ -182,6 +182,7 @@
   a,button{touch-action:manipulation}
   ::selection{background:var(--select);color:var(--text)}
   .wrap{max-width:1024px;margin:0 auto;padding:0 22px}
+  .visually-hidden{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
   .chev::after{content:" ›";font-weight:400}
   section{scroll-margin-top:84px}
 
@@ -413,7 +414,7 @@ html[dir=rtl] body{line-height:1.85}
   <div class="head-inner">
     <button class="burger" id="burger" aria-label="باز کردن منو" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
     <a class="brand" href="#top" aria-label="مارتین مسرور، خانه"><img class="logo-img" src="../assets/logo.svg" alt="Martin Miller logo" width="47" height="34" /><img class="logo-img logo-dark" src="../assets/logo-dark.svg" alt="" aria-hidden="true" width="47" height="34" /></a>
-    <nav class="head-nav" aria-label="بخش‌ها"><a href="#projects">پروژه‌ها</a><a href="../assets/Martin-Miller-Resume.pdf" target="_blank" rel="noopener">رزومه</a><a href="#contact">تماس</a></nav>
+    <nav class="head-nav" aria-label="بخش‌ها"><a href="#projects">پروژه‌ها</a><a href="../assets/Martin-Miller-Resume.pdf" target="_blank" rel="noopener">رزومه<span class="visually-hidden"> (PDF، در تب جدید باز می‌شود)</span></a><a href="#contact">تماس</a></nav>
     <div class="head-actions">
       <a class="lang-link" href="../" lang="en" hreflang="en">English</a>
       <button class="theme-toggle" id="themeToggle" aria-label="تغییر به حالت تیره" aria-pressed="false">
@@ -435,7 +436,7 @@ html[dir=rtl] body{line-height:1.85}
     <a href="#skills">مهارت‌ها <i>‹</i></a>
     <a href="#now">الان <i>‹</i></a>
     <a href="#contact">تماس <i>‹</i></a>
-    <a href="../assets/Martin-Miller-Resume.pdf" target="_blank" rel="noopener">رزومه <i>‹</i></a>
+    <a href="../assets/Martin-Miller-Resume.pdf" target="_blank" rel="noopener">رزومه<span class="visually-hidden"> (PDF، در تب جدید باز می‌شود)</span> <i>‹</i></a>
     <a href="../" lang="en" hreflang="en">English <i>‹</i></a>
   </nav>
   <div class="drawer-icons">
@@ -471,7 +472,7 @@ html[dir=rtl] body{line-height:1.85}
         </div>
         <div class="proj-body">
           <h3>Promply</h3><p class="tagline">دیگر هیچ پرامپت خوبی را گم نکن.</p>
-          <p>از آبان ۱۴۰۵ شروع کردم؛ حالا ۱۵۸ پرامپت و ۲۶ مقاله دارد. <bdi>PageSpeed</bdi> موبایل از ۷۳ به ۸۴ رسید. بدون ثبت‌نام بگرد و هر کدام را که به کارت می‌آید ذخیره کن.</p>
+          <p>از آبان ۱۴۰۵ شروع کردم؛ حالا ۱۵۸ پرامپت و ۲۶ مقاله دارد. <bdi lang="en">PageSpeed</bdi> موبایل از ۷۳ به ۸۴ رسید. بدون ثبت‌نام بگرد و هر کدام را که به کارت می‌آید ذخیره کن.</p>
           <ul class="mini-tags" role="list"><li>زنده</li><li>فارسی و راست‌چین</li><li>پرامپت‌های هوش مصنوعی</li></ul>
           <div class="proj-links"><a class="proj-link chev" href="https://promply.ir" target="_blank" rel="noopener" aria-label="باز کردن سایت، پرامپلی">باز کردن سایت</a></div>
         </div>
@@ -482,8 +483,8 @@ html[dir=rtl] body{line-height:1.85}
         </div>
         <div class="proj-body">
           <h3>captier</h3><p class="tagline">همان صفحه، سبک‌تر روی گوشی‌های ضعیف.</p>
-          <p>کتابخانه‌ای کوچک که توان دستگاه بازدیدکننده را می‌سنجد و روی صفحه می‌نویسد <bdi>low</bdi>، <bdi>mid</bdi> یا <bdi>high</bdi>. سایت می‌تواند افکت‌های سنگین را برای گوشی‌های ضعیف کنار بگذارد. زیر ۲ کیلوبایت، بدون وابستگی، <bdi>MIT</bdi>.</p>
-          <ul class="mini-tags" role="list"><li>متن‌باز</li><li>JavaScript</li><li>MIT</li></ul>
+          <p>کتابخانه‌ای کوچک که توان دستگاه بازدیدکننده را می‌سنجد و روی صفحه می‌نویسد <bdi lang="en">low</bdi>، <bdi lang="en">mid</bdi> یا <bdi lang="en">high</bdi>. سایت می‌تواند افکت‌های سنگین را برای گوشی‌های ضعیف کنار بگذارد. زیر ۲ کیلوبایت، بدون وابستگی، <bdi lang="en">MIT</bdi>.</p>
+          <ul class="mini-tags" role="list"><li>متن‌باز</li><li lang="en">JavaScript</li><li lang="en">MIT</li></ul>
           <div class="proj-links">
             <a class="proj-link chev" href="https://mrtinmlr.github.io/captier/" target="_blank" rel="noopener" aria-label="باز کردن دمو، کپتایر">باز کردن دمو</a>
             <a class="proj-link chev" href="https://github.com/MrtinMlr/captier" target="_blank" rel="noopener" aria-label="کد، کپتایر در گیت‌هاب">کد</a>
@@ -496,8 +497,8 @@ html[dir=rtl] body{line-height:1.85}
         </div>
         <div class="proj-body">
           <h3>Dixlen</h3><p class="tagline">کامیونیتی‌ای که از صفر می‌سازمش.</p>
-          <p>پروفایل، فید، گروه، امتیاز، بج و رتبه. بک‌اند با <bdi>Rust</bdi>، فرانت با ری‌اکت.</p>
-          <ul class="mini-tags" role="list"><li>در حال انجام</li><li>Rust + React</li><li>گیمیفیکیشن</li></ul>
+          <p>پروفایل، فید، گروه، امتیاز، بج و رتبه. بک‌اند با <bdi lang="en">Rust</bdi>، فرانت با ری‌اکت.</p>
+          <ul class="mini-tags" role="list"><li>در حال انجام</li><li lang="en">Rust + React</li><li>گیمیفیکیشن</li></ul>
           <div class="proj-links"><a class="proj-link chev" href="https://mrtinmlr.github.io/Dixlen/" target="_blank" rel="noopener" aria-label="باز کردن دمو، دیکسلن">باز کردن دمو</a><a class="proj-link chev" href="https://github.com/MrtinMlr/Dixlen" target="_blank" rel="noopener" aria-label="کد، دیکسلن در گیت‌هاب">کد</a></div>
         </div>
       </article>
@@ -508,7 +509,7 @@ html[dir=rtl] body{line-height:1.85}
         <div class="proj-body">
           <h3>FinanceLand</h3><p class="tagline">پول، به زبان ساده.</p>
           <p>کانال یوتیوب درباره پول، به انگلیسی ساده و بدون اصطلاح‌های سنگین. ویدیوی اول آماده است و دومی در راه.</p>
-          <ul class="mini-tags" role="list"><li>زنده</li><li>YouTube</li></ul>
+          <ul class="mini-tags" role="list"><li>زنده</li><li lang="en">YouTube</li></ul>
           <div class="proj-links"><a class="proj-link chev" href="https://www.youtube.com/@financeland" target="_blank" rel="noopener" aria-label="باز کردن کانال، فایننس‌لند در یوتیوب">باز کردن کانال</a></div>
         </div>
       </article>
@@ -518,12 +519,12 @@ html[dir=rtl] body{line-height:1.85}
   <!-- ABOUT -->
   <section id="about" tabindex="-1">
     <div class="sec-head reveal"><h2 class="title">درباره من</h2></div>
-    <p class="lead reveal">زود بیرون می‌دهم و جلوی چشم همه بهترش می‌کنم. یک قدم کوچک برمی‌دارم، منتشرش می‌کنم و می‌روم سراغ قدم بعدی، چون چیزهای ساده هر روز به کار می‌آیند.</p>
+    <p class="lead reveal">زود آنلاینش می‌کنم و جلوی چشم همه بهترش می‌کنم: یک قدم کوچک برمی‌دارم، منتشرش می‌کنم، تکرار می‌کنم. چیزهای ساده هر روز به کار می‌آیند، پس من هم کارهایم را ساده نگه می‌دارم.</p>
     <p class="small-label reveal">با هم چه بسازیم</p>
     <div class="grid4 stagger">
       <div class="build-card reveal"><h3>وب‌سایت</h3><p>صفحه‌هایی که سریع باز می‌شوند و روی گوشی راحت‌اند. بدون اجبار به ساخت حساب.</p></div>
       <div class="build-card reveal"><h3>ابزار هوش مصنوعی</h3><p>پرامپت می‌نویسم و جایی می‌سازم که بمانند.</p></div>
-      <div class="build-card reveal"><h3>کامیونیتی</h3><p>دیکسلن پروفایل، فید و گروه دارد. با <bdi>Rust</bdi> می‌نویسمش.</p></div>
+      <div class="build-card reveal"><h3>کامیونیتی</h3><p>دیکسلن پروفایل، فید و گروه دارد. با <bdi lang="en">Rust</bdi> می‌نویسمش.</p></div>
       <div class="build-card reveal"><h3>محتوا</h3><p>پست و ویدیو، یکی‌یکی و علنی.</p></div>
     </div>
     <p class="note-line reveal">فکری توی سرت هست؟ بگو. نصفه‌اش هم کافی است.</p>
@@ -532,7 +533,7 @@ html[dir=rtl] body{line-height:1.85}
   <!-- SKILLS -->
   <section id="skills" tabindex="-1">
     <div class="sec-head reveal"><h2 class="title">مهارت‌ها</h2></div>
-    <ul class="pills reveal" role="list">
+    <ul class="pills reveal" role="list" lang="en">
       <li class="pill">Rust</li><li class="pill">React</li><li class="pill">JavaScript</li><li class="pill">PHP</li><li class="pill">MySQL</li>
       <li class="pill">Front-End</li><li class="pill">UI Design</li><li class="pill">AI Prompts</li>
       <li class="pill">Community Building</li><li class="pill">YouTube</li><li class="pill">SEO</li><li class="pill">Git &amp; GitHub</li>
@@ -573,7 +574,7 @@ html[dir=rtl] body{line-height:1.85}
         <h2>PDF می‌خواهی؟</h2>
         <p>پروژه‌ها، مهارت‌ها و تجربه‌ها؛ یک صفحه که مستقیم توی مرورگر باز می‌شود.</p>
       </div>
-      <a class="btn" href="../assets/Martin-Miller-Resume.pdf" target="_blank" rel="noopener">مشاهده رزومه</a>
+      <a class="btn" href="../assets/Martin-Miller-Resume.pdf" target="_blank" rel="noopener">مشاهده رزومه<span class="visually-hidden"> (PDF، در تب جدید باز می‌شود)</span></a>
     </div>
   </section>
 </div>
@@ -631,7 +632,7 @@ html[dir=rtl] body{line-height:1.85}
       if(pendingFocus){
         var pf=pendingFocus;
         pendingFocus=null;
-        pf.focus();
+        pf.focus({preventScroll:true});
       }else if(lastFocus&&lastFocus.focus)lastFocus.focus();
     }
   }
@@ -665,7 +666,7 @@ html[dir=rtl] body{line-height:1.85}
   function syncThemeBtn(){
     var dark=document.documentElement.getAttribute("data-theme")==="dark";
     themeToggle.setAttribute("aria-pressed",dark?"true":"false");
-    themeToggle.setAttribute("aria-label",dark?"تغییر به حالت روشن":"Switch to dark mode");
+    themeToggle.setAttribute("aria-label",dark?"تغییر به حالت روشن":"تغییر به حالت تیره");
   }
   function applyTheme(t){document.documentElement.setAttribute("data-theme",t);var m=document.getElementById("themeColor");if(m){m.setAttribute("content",t==="dark"?"#000000":"#FFFFFF");}syncThemeBtn();}
   themeToggle.addEventListener("click",function(){

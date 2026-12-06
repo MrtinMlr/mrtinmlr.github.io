@@ -46,7 +46,7 @@ See everything on GitHub: https://github.com/MrtinMlr
 
 ## About
 
-I ship early and keep improving in the open. One small step, then publish, then the next step, because simple things get used every day.
+I ship early and keep improving in the open: one small step, publish, repeat. Simple things get used every day, so I keep mine simple.
 
 ## What I do
 
