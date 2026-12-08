@@ -49,6 +49,7 @@
 </script>
 <title>Martin Miller · Web Developer</title>
 <script>document.documentElement.className += " js";(function(){var d=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;document.documentElement.setAttribute("data-theme",d?"dark":"light");var m=document.getElementById("themeColor");if(m){m.setAttribute("content",d?"#000000":"#FFFFFF");}})();</script>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/inter-var.woff2">
 <style>
   @font-face{font-family:"Inter";src:url("assets/fonts/inter-var.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
   @font-face{font-family:"SF Pro Display Fallback";src:local("Roboto");font-weight:400;font-style:normal;font-display:swap;size-adjust:93.3%;ascent-override:95.21%;descent-override:24.12%;line-gap-override:0%}
@@ -414,7 +415,7 @@
   </div>
 </header>
 <div class="scrim" id="scrim"></div>
-<aside class="drawer" id="drawer" aria-hidden="true" aria-label="Menu" role="dialog" aria-modal="true">
+<div class="drawer" id="drawer" aria-hidden="true" aria-label="Menu" role="dialog" aria-modal="true">
   <div class="drawer-top">
     <img class="logo-img" src="assets/logo.svg" alt="Martin Miller logo" width="36" height="26" /><img class="logo-img logo-dark" src="assets/logo-dark.svg" alt="" aria-hidden="true" width="36" height="26" />
     <button class="drawer-close" id="drawerClose" aria-label="Close menu">✕</button>
@@ -434,7 +435,7 @@
     <a class="icon-link" href="https://t.me/mrt1u" target="_blank" rel="noopener" aria-label="Telegram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg></a>
     <a class="icon-link" href="https://instagram.com/MrtinMlr" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor" stroke="none"/></svg></a>
   </div>
-</aside>
+</div>
 
 <main id="main">
 <div class="wrap" id="top">
