@@ -1,0 +1,26 @@
+# Martin Miller
+
+> Web developer. I build websites, tools, and videos: small things that work well and get used every day.
+
+## Projects
+
+- [Promply](https://promply.ir): A Persian library of AI prompts, with articles. Browse without signing up and save the ones you reuse.
+- [captier](https://mrtinmlr.github.io/captier/): A tiny JavaScript library (under 2 KB, MIT) that checks how capable a visitor's device is and marks the page low, mid, or high, so sites can skip heavy effects where they would lag. Code: https://github.com/MrtinMlr/captier
+- [Dixlen](https://mrtinmlr.github.io/Dixlen/): A social community built from zero: profiles, a feed, groups, points, badges, and ranks. Rust on the back end, React on the front. Code: https://github.com/MrtinMlr/Dixlen
+- [FinanceLand](https://www.youtube.com/@financeland): A YouTube channel about personal finance, in plain English.
+
+## Pages
+
+- [Home](https://mrtinmlr.github.io/): Projects, about, skills, and contact.
+- [Persian version](https://mrtinmlr.github.io/fa/): The same page in Persian.
+- [Resume (PDF)](https://mrtinmlr.github.io/assets/Martin-Miller-Resume.pdf): One page: projects, skills, and experience.
+
+## Contact
+
+- Email: mrtinmlr@gmail.com
+- GitHub: https://github.com/MrtinMlr
+- Telegram: https://t.me/mrt1u
+- Instagram: https://instagram.com/MrtinMlr
+- X: https://x.com/MrtinMlr
+- YouTube: https://youtube.com/@MrtinMlr
+- TikTok: https://tiktok.com/@mrtinmlr
