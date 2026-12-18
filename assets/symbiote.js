@@ -198,12 +198,15 @@ function layer(name) {
 }
 
 // Keep artwork in its original colors. Measure visible rectangles once per sweep.
+// Local change: img[data-symbiote-invert] opts out of the hole so monochrome
+// artwork (the site logo) inverts with the page instead of showing a box of
+// the old theme background around it during the sweep.
 function makeWash(canvas, spreading, w, h) {
   const ctx = canvas.getContext('2d', { willReadFrequently: true })
   if (!ctx) return null
   ctx.scale(canvas.width / w, canvas.height / h)
   const holes = []
-  for (const el of document.querySelectorAll('img,video,canvas,[data-symbiote-ignore]')) {
+  for (const el of document.querySelectorAll('img:not([data-symbiote-invert]),video,canvas,[data-symbiote-ignore]')) {
     const r = el.getBoundingClientRect()
     if (r.bottom <= 0 || r.top >= h || r.right <= 0 || r.left >= w) continue
     holes.push([r.left, r.top, r.width, r.height])
