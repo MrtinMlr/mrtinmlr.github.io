@@ -372,6 +372,22 @@
   .lang-link:active{background-color:var(--chip);transform:scale(.94)}
   @media (hover:hover){.lang-link:hover{background-color:var(--chip)}}
 
+
+  /* ---------- LANGUAGE SWITCH TRANSITION ---------- */
+  /* Cross-document view transition: switching EN/FA fades the old page
+     out through a soft blur while the new page comes into focus, hiding
+     the RTL/LTR mirror flip. Browsers without support just navigate. */
+  @view-transition{navigation:auto}
+  ::view-transition-old(root),::view-transition-new(root){mix-blend-mode:normal}
+  ::view-transition-old(root){animation:lang-out .45s ease both}
+  ::view-transition-new(root){animation:lang-in .45s ease both}
+  @keyframes lang-out{to{opacity:0;filter:blur(8px)}}
+  @keyframes lang-in{from{opacity:0;filter:blur(8px)}}
+  @media (prefers-reduced-motion:reduce){
+    @view-transition{navigation:none}
+    ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
+  }
+
   /* ---------- PRINT ---------- */
   @media print{
     .site-head,.drawer,.scrim,.theme-toggle,.lang-link,.foot-icons,.skip-link{display:none!important}
