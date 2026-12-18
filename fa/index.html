@@ -685,10 +685,33 @@ html[dir=rtl] body{line-height:1.85}
     themeToggle.setAttribute("aria-label",dark?"تغییر به حالت روشن":"تغییر به حالت تیره");
   }
   function applyTheme(t){document.documentElement.setAttribute("data-theme",t);var m=document.getElementById("themeColor");if(m){m.setAttribute("content",t==="dark"?"#000000":"#FFFFFF");}syncThemeBtn();}
+  /* Symbiote (MIT, github.com/vishalx0707/symbiote): Venom-style theme sweep.
+     Lazy-loaded on the first toggle click so the initial load stays light;
+     if the module fails to load, the plain instant toggle below still works. */
+  var symbioteTheme=null,symbioteLoading=false;
+  function flipTheme(){applyTheme(document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark");}
   themeToggle.addEventListener("click",function(){
     themeManual=true;
-    applyTheme(document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark");
+    if(symbioteTheme||symbioteLoading)return; /* symbiote handles clicks once loaded */
+    symbioteLoading=true;
+    import(new URL("../assets/symbiote.js",document.baseURI)).then(function(mod){
+      symbioteTheme=mod.symbiote(themeToggle,{duration:900,storageKey:null});
+      symbioteLoading=false;
+      symbioteTheme.toggle();
+    }).catch(function(){
+      symbioteLoading=false;
+      flipTheme();
+    });
   });
+  /* keep meta theme-color and the button label in sync when symbiote flips data-theme */
+  if(window.MutationObserver){
+    new MutationObserver(function(){
+      var dark=document.documentElement.getAttribute("data-theme")==="dark";
+      var m=document.getElementById("themeColor");
+      if(m)m.setAttribute("content",dark?"#000000":"#FFFFFF");
+      syncThemeBtn();
+    }).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
+  }
   if(themeMq.addEventListener){
     themeMq.addEventListener("change",function(e){if(!themeManual)applyTheme(e.matches?"dark":"light");});
   }
